@@ -18,7 +18,12 @@ namespace actividad_10_18
             {
                 Console.WriteLine("ingrese id de usuario/ cero para salir");
                 int.TryParse(Console.ReadLine(), out id);
-                if (usuario.ContainsKey(id))
+                if (id==0)
+                {
+
+                }
+                
+                else if(usuario.ContainsKey(id))
                 {
                     Console.WriteLine("ID ya existente");
                 }
@@ -29,9 +34,9 @@ namespace actividad_10_18
                     usuario.Add(id, nombre);
                 }
             }
-            for (int i = 0; i < usuario.Count; i++)
+            foreach (var item in usuario)
             {
-                Console.WriteLine("id: "+usuario.Keys+" nombres: "+usuario.Values);   
+                Console.WriteLine("id: "+item.Key+ " nombre: "+item.Value);
             }
             
         }
