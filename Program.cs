@@ -16,7 +16,7 @@ namespace actividad_10_18
             string nombre;
             while (id != 0)
             {
-                Console.WriteLine("ingrese contrasena de usuario/ cero para salir");
+                Console.WriteLine("ingrese id de usuario/ cero para salir");
                 int.TryParse(Console.ReadLine(), out id);
                 if (usuario.ContainsKey(id))
                 {
@@ -31,9 +31,9 @@ namespace actividad_10_18
             }
             for (int i = 0; i < usuario.Count; i++)
             {
-                
+                Console.WriteLine("id: "+usuario.Keys+" nombres: "+usuario.Values);   
             }
-            ;
+            
         }
     }
 }
